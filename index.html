@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esakkimuthu K | Digital Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #111827, #2563eb);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        nav {
+            background: #111827;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 25px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #2563eb;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2563eb;
+            padding-bottom: 8px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: #e0ecff;
+            color: #1e40af;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .project {
+            border-left: 4px solid #2563eb;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        .project h3 {
+            color: #111827;
+            margin-bottom: 5px;
+        }
+
+        .contact a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            background: #111827;
+            color: white;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Esakkimuthu K</h1>
+    <p>Computer Science Engineering Student | Aspiring Software Developer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science and Engineering student interested in
+            software development, programming, artificial intelligence and
+            emerging technologies. I am continuously improving my technical
+            skills through academic projects, coding practice and practical
+            learning.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+
+        <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
+        <p><strong>Francis Xavier's Engineering College</strong></p>
+        <p>2025 – 2029</p>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <div class="skills">
+            <span class="skill">C</span>
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">GitHub</span>
+            <span class="skill">VS Code</span>
+            <span class="skill">Machine Learning</span>
+            <span class="skill">Artificial Intelligence</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>AI Smart Grid Resilience</h3>
+            <p>
+                A smart-grid monitoring project focused on anomaly detection,
+                abnormal voltage detection, temperature monitoring and
+                machine-learning-based grid analysis.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Programming Projects</h3>
+            <p>
+                Developed and practiced multiple programming solutions using
+                C, Python and Java, including algorithms, loops, arrays,
+                number problems and problem-solving exercises.
+            </p>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <h2>Certifications & Learning</h2>
+
+        <ul>
+            <li>Programming and Problem Solving</li>
+            <li>Python Programming</li>
+            <li>Artificial Intelligence and Machine Learning – Learning</li>
+            <li>GitHub and Version Control – Learning</li>
+        </ul>
+    </section>
+
+    <section id="achievements">
+        <h2>Achievements & Activities</h2>
+
+        <ul>
+            <li>Participating in coding and technical activities</li>
+            <li>Working on AI and Machine Learning projects</li>
+            <li>Developing practical programming skills</li>
+            <li>Building projects for hackathons and technical competitions</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+
+        <p><strong>Name:</strong> Esakkimuthu K</p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/esakimuthu934-afk" target="_blank">
+                github.com/esakimuthu934-afk
+            </a>
+        </p>
+
+        <p>
+            <strong>Email:</strong>
+            Add your email address here
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            Add your LinkedIn profile here
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Esakkimuthu K | Digital Resume</p>
+</footer>
+
+</body>
+</html>
